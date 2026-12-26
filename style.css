@@ -1,0 +1,445 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+}
+/* le header */
+header{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 20px;
+    background-color: #26348f;
+    color: white;
+}
+.logo{
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #fdfdfd;
+}
+
+nav{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+nav a:hover{
+    color: #ffc928;
+}
+/* la banniere */
+.banniere {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+    padding: 30px 20px;
+    text-align: center;
+    color: white;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+        url("images/logo.jpeg");
+    background-position: center;
+    background-size: cover;
+}
+
+.banniere h1 {
+    margin: 0 0 10px;
+    font-size: clamp(1.8rem, 5vw, 3rem);
+    color: #ffffff;
+}
+
+.banniere p {
+    margin: 0 0 20px;
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+
+.banniere a {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #ffc928;
+    color: #141a3a;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: transform 0.2s;
+}
+
+.banniere a:hover {
+    transform: scale(1.05);
+}
+/* la boutique */
+.conteneur-carte {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    padding: 0 15px;
+}
+
+.carte {
+    overflow: hidden;
+    padding-bottom: 12px;
+}
+
+.carte img {
+    height: 300px;
+    object-fit: cover;
+}
+
+.lesBoutons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.lesBoutons button,
+.ajouter {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    background: #26348f;
+    color: white;
+    cursor: pointer;
+}
+
+.lesBoutons button:hover,
+.ajouter:hover {
+    background: #1b2466;
+}
+/* les nouveautees */
+.nouveautees h2{
+    text-align: center;
+}
+.conteneur-carte{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.carte{
+    width: 300px;
+    border: 1px solid  #1b2466;
+    text-align: center;
+    border-radius: 10px;
+    gap: 10px;
+}
+.carte img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.2s;
+}
+.carte img:hover{
+   transform: scale(1.1);
+}
+
+/* le panier */
+.section-panier {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 400px;
+    min-height: 50vh;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.section-panier .ligne-panier {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+}
+main h1 {
+    text-align: center;
+}
+
+.ligne-panier {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    max-width: 600px;
+    margin: 0 auto 10px;
+    padding: 10px 15px;
+    border: 1px solid #ffc928;
+    border-radius: 10px;
+}
+
+.retirer,
+#commander {
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    color: white;
+    cursor: pointer;
+}
+
+.retirer {
+    background: #c62828;
+}
+
+#total {
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+#commander {
+    display: block;
+    margin: 20px auto;
+    background: #1b7f3b;
+}
+.ajouter.ajoute,
+.ajouter.ajoute:hover {
+    background: #1b7f3b;
+}
+#compteur{
+    color: #e60606;
+}
+
+/* contact */
+main h1 {
+    color: #1b2466;
+    font-weight: bold;
+}
+main p {
+    text-align: center;
+    color: #26348f;
+   
+}
+main p a{
+    color: #1b2466;
+        text-decoration: none;
+}
+
+/* le formulaire de contact */
+#formulaire {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 420px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+   
+}
+
+#formulaire label {
+    font-weight: bold;
+    color: #26348f;
+}
+
+#formulaire input,
+#formulaire textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+#formulaire textarea {
+    resize: vertical;
+}
+
+#formulaire input:focus,
+#formulaire textarea:focus {
+    outline: 2px solid #26348f;
+    border-color: transparent;
+}
+
+#formulaire button {
+    padding: 12px;
+    background: #26348f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#formulaire button:hover {
+    background: #1b2466;
+}
+
+/* le footer */
+footer {
+    margin-top: 40px;
+    padding: 30px 20px 15px;
+    background: #1b2466;
+    color: white;
+}
+
+.footer-contenu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer-contenu>div {
+    flex: 1 1 220px;
+}
+
+footer h3 {
+    margin: 0 0 10px;
+    color: #ffc928;
+}
+
+footer p {
+    margin: 5px 0;
+    color: white;
+}
+
+footer a {
+    display: block;
+    margin: 6px 0;
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #ffc928;
+}
+
+.copyright {
+    margin-top: 20px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.9rem;
+}
+
+/* les animations */
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.banniere h1,
+.banniere p,
+.carte {
+    animation: apparition 0.6s ease both;
+}
+
+.carte {
+    transition: box-shadow 0.3s, translate 0.3s;
+}
+
+.carte:hover {
+    translate: 0 -6px;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+button {
+    transition: transform 0.2s;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* version mobile */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        padding: 12px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .banniere {
+        min-height: 280px;
+        padding: 20px 15px;
+    }
+
+    .banniere p {
+        font-size: 1rem;
+    }
+
+    .conteneur-carte {
+        gap: 10px;
+        padding: 0 10px;
+    }
+
+    .carte {
+        width: calc(50% - 5px);
+        box-sizing: border-box;
+        font-size: 0.9rem;
+    }
+
+    .carte img {
+        height: 200px;
+    }
+
+    .ajouter {
+        padding: 8px;
+        font-size: 0.8rem;
+    }
+
+    #contenu-panier {
+        width: 100%;
+    }
+
+    .footer-contenu {
+        flex-direction: column;
+    }
+
+    .footer-contenu>div {
+        flex: none;
+    }
+}
